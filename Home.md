@@ -4,7 +4,7 @@ Welcome to the GitHub CLI MCP wiki!
 
 GitHub CLI MCP is a server that wraps GitHub CLI commands, making them available to AI assistants through the Model Context Protocol (MCP). This allows AI assistants to interact with GitHub repositories programmatically.
 
-![GitHub CLI MCP](https://raw.githubusercontent.com/CodingButterBot/gh_cli_mcp/master/gh-cli-mcp.png)
+<img src="https://raw.githubusercontent.com/CodingButterBot/gh_cli_mcp/master/gh-cli-mcp.png" alt="GitHub CLI MCP" width="33%">
 
 ## Quick Links
 
