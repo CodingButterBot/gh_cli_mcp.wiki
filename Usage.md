@@ -49,6 +49,36 @@ GitHub CLI MCP can be used with any AI assistant that supports the Model Context
 2. Configure your AI assistant to communicate with the server via stdio
 3. Use the Model Context Protocol to invoke GitHub CLI tools
 
+### Using with Claude
+
+#### Claude Code (CLI)
+
+1. Start the GitHub CLI MCP server in one terminal:
+   ```bash
+   gh-cli-mcp
+   ```
+
+2. In another terminal, start Claude Code with the MCP flag:
+   ```bash
+   claude --mcp "gh-cli-mcp:github-cli:stdio:http://localhost:8888"
+   ```
+
+3. Now you can ask Claude to interact with GitHub. Examples:
+   - "List my open pull requests"
+   - "Create a new issue titled 'Fix navbar styling'"
+   - "Show me the details of PR #123"
+
+#### Claude Desktop App
+
+1. Start the GitHub CLI MCP server:
+   ```bash
+   gh-cli-mcp
+   ```
+
+2. In Claude Desktop, ensure you've added the MCP integration in Settings.
+
+3. Then you can ask Claude to perform GitHub tasks similar to the examples above.
+
 ## Tool Invocation Examples
 
 Here are some examples of how to invoke GitHub CLI MCP tools:
