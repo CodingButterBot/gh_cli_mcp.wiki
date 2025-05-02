@@ -14,7 +14,7 @@ Before installing GitHub CLI MCP, you need to install and authenticate the GitHu
 ### Installing GitHub CLI
 
 Follow the official instructions for your operating system:
-https://cli.github.com/manual/installation
+https://github.com/cli/cli#installation
 
 ### Authenticating GitHub CLI
 
